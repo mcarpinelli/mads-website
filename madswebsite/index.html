@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Madeline Carpinelli — Director / Producer / Writer</title>
+<meta name="description" content="Portfolio of Madeline Carpinelli — director, producer, and writer. Reel, selected film credits, and essays.">
+<meta name="theme-color" content="#080b08">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+
+<meta property="og:title" content="Madeline Carpinelli — Director / Producer / Writer">
+<meta property="og:description" content="Reel, selected film credits, and essays.">
+<meta property="og:type" content="website">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="term-titlebar">
+  <div class="term-titlebar__row">
+    <div class="term-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="term-path">madeline@portfolio: ~</div>
+  </div>
+  <nav class="term-titlebar__row term-titlebar__nav" aria-label="Primary">
+    <a href="#about">about</a>
+    <a href="#reel">reel</a>
+    <a href="#credits">credits</a>
+    <a href="#essays">essays</a>
+    <a href="#contact">contact</a>
+    <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Cycle color theme">theme:phosphor</button>
+  </nav>
+</header>
+
+<main id="main">
+  <div class="wrap">
+    <div class="boot" aria-live="polite">
+      <pre id="boot-output"></pre>
+      <button id="boot-skip" class="boot-skip" type="button">skip intro →</button>
+    </div>
+
+    <section class="hero" id="about">
+      <div class="hero__prompt"><span class="prompt-sym">madeline@portfolio ~ %</span> cat about.md</div>
+      <h1>Madeline <span class="accent">Carpinelli</span></h1>
+      <p class="hero__role">Director · Producer · Writer</p>
+      <p class="hero__bio">
+        <!-- TODO: replace with your real bio. Two or three sentences: what you make,
+             what draws you to it, and any credential worth naming (festival, network, etc). -->
+        I make character-driven stories for narrative, documentary, and branded work —
+        from first draft through the final cut. Recent projects have screened at regional
+        festivals and shipped for independent and commercial clients. Based in Los Angeles,
+        available for freelance directing, producing, and writing work.
+      </p>
+      <p class="hero__meta">Los Angeles, CA · Open to freelance &amp; project-based work</p>
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="#reel">watch reel</a>
+        <a class="btn" href="#credits">view credits</a>
+        <a class="btn" href="#contact">get in touch</a>
+      </div>
+    </section>
+
+    <section id="reel">
+      <div class="section__head">
+        <div class="section__kicker">02</div>
+        <h2 class="section__title"><span class="prompt-sym">$</span>./play reel.mp4</h2>
+        <p class="section__intro">Director and editing work, cut together. Full-length screeners available on request.</p>
+      </div>
+
+      <div class="reel-grid">
+        <article class="reel-card">
+          <div id="reel-director-frame" class="reel-card__placeholder">
+            <span class="glyph">▶</span>
+            <span>Director's reel not linked yet.<br>Add a URL in <code>assets/js/config.js</code>.</span>
+          </div>
+          <div class="reel-card__body">
+            <h3 class="reel-card__title">Director's Reel</h3>
+            <p class="reel-card__meta">Runtime 2:45</p>
+            <p class="reel-card__logline">A survey of narrative and commercial directing work.</p>
+          </div>
+        </article>
+
+        <article class="reel-card">
+          <div id="reel-editing-frame" class="reel-card__placeholder">
+            <span class="glyph">▶</span>
+            <span>Editing reel not linked yet.<br>Add a URL in <code>assets/js/config.js</code>.</span>
+          </div>
+          <div class="reel-card__body">
+            <h3 class="reel-card__title">Editing Reel</h3>
+            <p class="reel-card__meta">Runtime 3:10</p>
+            <p class="reel-card__logline">Cut-driven highlights across narrative, doc, and branded projects.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="credits">
+      <div class="section__head">
+        <div class="section__kicker">03</div>
+        <h2 class="section__title"><span class="prompt-sym">$</span>ls -la credits/</h2>
+        <p class="section__intro">Selected filmography, sorted by year. Full CV available on request.</p>
+      </div>
+
+      <div id="credits-filter" class="filter-bar" role="group" aria-label="Filter credits by role">
+        <button type="button" data-role="all" aria-pressed="true">all</button>
+        <button type="button" data-role="director" aria-pressed="false">director</button>
+        <button type="button" data-role="producer" aria-pressed="false">producer</button>
+        <button type="button" data-role="writer" aria-pressed="false">writer</button>
+        <button type="button" data-role="editor" aria-pressed="false">editor</button>
+      </div>
+
+      <!-- TODO: replace every row below with your real credits.
+           data-roles accepts one or more of: director producer writer editor -->
+      <div class="credits-group">
+        <p class="credits-group__label">Feature Films</p>
+        <table class="credits-table">
+          <caption class="visually-hidden">Feature film credits</caption>
+          <thead>
+            <tr><th scope="col">Title</th><th scope="col">Role</th><th scope="col">Format</th><th scope="col">Year</th></tr>
+          </thead>
+          <tbody>
+            <tr data-roles="director writer">
+              <td class="title-cell">STATIC BLOOM</td>
+              <td><span class="role-tag">Director</span><span class="role-tag">Writer</span></td>
+              <td>Feature, 94 min</td>
+              <td class="year-cell">2025</td>
+            </tr>
+            <tr data-roles="producer">
+              <td class="title-cell">THE LONG COMMUTE</td>
+              <td><span class="role-tag">Producer</span></td>
+              <td>Feature, 101 min</td>
+              <td class="year-cell">2023</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="credits-group">
+        <p class="credits-group__label">Short Films</p>
+        <table class="credits-table">
+          <caption class="visually-hidden">Short film credits</caption>
+          <thead>
+            <tr><th scope="col">Title</th><th scope="col">Role</th><th scope="col">Format</th><th scope="col">Year</th></tr>
+          </thead>
+          <tbody>
+            <tr data-roles="director editor">
+              <td class="title-cell">GLASS HOUR</td>
+              <td><span class="role-tag">Director</span><span class="role-tag">Editor</span></td>
+              <td>Short, 14 min</td>
+              <td class="year-cell">2024</td>
+            </tr>
+            <tr data-roles="director writer editor">
+              <td class="title-cell">NIGHT SHIFT AT THE ARCADE</td>
+              <td><span class="role-tag">Director</span><span class="role-tag">Writer</span><span class="role-tag">Editor</span></td>
+              <td>Short, 9 min</td>
+              <td class="year-cell">2022</td>
+            </tr>
+            <tr data-roles="editor">
+              <td class="title-cell">PAPER ROUTES</td>
+              <td><span class="role-tag">Editor</span></td>
+              <td>Short, 11 min</td>
+              <td class="year-cell">2021</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="credits-group">
+        <p class="credits-group__label">Documentary</p>
+        <table class="credits-table">
+          <caption class="visually-hidden">Documentary credits</caption>
+          <thead>
+            <tr><th scope="col">Title</th><th scope="col">Role</th><th scope="col">Format</th><th scope="col">Year</th></tr>
+          </thead>
+          <tbody>
+            <tr data-roles="producer editor">
+              <td class="title-cell">FIELD NOTES</td>
+              <td><span class="role-tag">Producer</span><span class="role-tag">Editor</span></td>
+              <td>Documentary, 52 min</td>
+              <td class="year-cell">2023</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="credits-group">
+        <p class="credits-group__label">Commercial &amp; Branded</p>
+        <table class="credits-table">
+          <caption class="visually-hidden">Commercial and branded content credits</caption>
+          <thead>
+            <tr><th scope="col">Title</th><th scope="col">Role</th><th scope="col">Format</th><th scope="col">Year</th></tr>
+          </thead>
+          <tbody>
+            <tr data-roles="director">
+              <td class="title-cell">RUNWELL — "First Mile" campaign</td>
+              <td><span class="role-tag">Director</span></td>
+              <td>Branded, 3 spots</td>
+              <td class="year-cell">2025</td>
+            </tr>
+            <tr data-roles="editor">
+              <td class="title-cell">ORCHARD CO. — brand film</td>
+              <td><span class="role-tag">Editor</span></td>
+              <td>Branded, 4 min</td>
+              <td class="year-cell">2022</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p class="credits-note">Full resume and screeners available on request — see <a href="#contact">contact</a>.</p>
+    </section>
+
+    <section id="essays">
+      <div class="section__head">
+        <div class="section__kicker">04</div>
+        <h2 class="section__title"><span class="prompt-sym">$</span>ls essays/</h2>
+        <p class="section__intro">Occasional writing on craft, process, and the work itself.</p>
+      </div>
+
+      <div class="essay-grid">
+        <a class="essay-card" href="essays/directing-in-the-edit.html">
+          <p class="essay-card__meta">essays/directing-in-the-edit.html · 2025</p>
+          <h3 class="essay-card__title">Directing in the Edit</h3>
+          <p class="essay-card__excerpt">Most of what people call "directing" actually happens after the set is struck — in the room where the footage gets a shape.</p>
+          <span class="essay-card__go">read</span>
+        </a>
+
+        <a class="essay-card" href="essays/the-cut-is-the-argument.html">
+          <p class="essay-card__meta">essays/the-cut-is-the-argument.html · 2024</p>
+          <h3 class="essay-card__title">The Cut Is the Argument</h3>
+          <p class="essay-card__excerpt">Every edit decision is a small claim about what the scene is actually about. Most disagreements on a cut are disagreements about that claim.</p>
+          <span class="essay-card__go">read</span>
+        </a>
+
+        <a class="essay-card" href="essays/on-working-fast.html">
+          <p class="essay-card__meta">essays/on-working-fast.html · 2023</p>
+          <h3 class="essay-card__title">On Working Fast</h3>
+          <p class="essay-card__excerpt">Low-budget filmmaking forces a kind of discipline that's easy to lose once there's more money in the room. Some notes on keeping it.</p>
+          <span class="essay-card__go">read</span>
+        </a>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="section__head">
+        <div class="section__kicker">05</div>
+        <h2 class="section__title"><span class="prompt-sym">$</span>./contact --open</h2>
+        <p class="section__intro">Available for freelance directing, producing, writing, and editing work.</p>
+      </div>
+
+      <ul id="contact-list" class="contact-list">
+        <noscript>
+          <li><a class="cmd" href="mailto:hello@example.com">mail hello@example.com</a></li>
+        </noscript>
+      </ul>
+    </section>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; width:100%;">
+    <span>© <span id="year">2026</span> Madeline Carpinelli. Built with HTML, CSS, and JS — no framework.</span>
+    <span><a href="https://github.com/mcarpinelli/mads-website" target="_blank" rel="noopener">view source</a></span>
+  </div>
+</footer>
+
+<div class="console">
+  <button id="console-toggle" class="console__toggle" type="button" aria-expanded="false" aria-controls="console-panel">
+    <span class="prompt-sym">❯</span> open terminal
+  </button>
+  <div id="console-panel" class="console__panel" hidden>
+    <div id="console-log" class="console__log" role="log" aria-live="polite"></div>
+    <form id="console-form" class="console__form">
+      <label for="console-input" class="prompt-sym">❯</label>
+      <input id="console-input" type="text" autocomplete="off" spellcheck="false" aria-label="Command input">
+    </form>
+  </div>
+</div>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/main.js"></script>
+<script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+</body>
+</html>

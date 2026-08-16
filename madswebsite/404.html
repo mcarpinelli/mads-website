@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>404 — Madeline Carpinelli</title>
+<meta name="robots" content="noindex">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<header class="term-titlebar">
+  <div class="term-titlebar__row">
+    <div class="term-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="term-path">madeline@portfolio: ~</div>
+  </div>
+</header>
+<main>
+  <div class="wrap notfound">
+    <p class="dim">madeline@portfolio ~ % cd <span id="path"></span></p>
+    <p><code>bash: cd: No such file or directory</code></p>
+    <p class="dim">That page doesn't exist. Try heading back home.</p>
+    <a class="btn btn--primary" href="/">cd ~</a>
+  </div>
+</main>
+<script>document.getElementById("path").textContent = location.pathname;</script>
+</body>
+</html>

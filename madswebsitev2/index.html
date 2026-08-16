@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Madeline Carpinelli — Director / Producer / Writer</title>
+<meta name="description" content="Portfolio of Madeline Carpinelli — director, producer, and writer. Sizzle reel, selected work, and essays.">
+<meta name="theme-color" content="#08090a">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+
+<meta property="og:title" content="Madeline Carpinelli — Director / Producer / Writer">
+<meta property="og:description" content="Sizzle reel, selected work, and essays.">
+<meta property="og:type" content="website">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<nav class="site-nav" aria-label="Primary">
+  <div class="site-nav__inner">
+    <a class="site-nav__mark" href="#top">M<span class="accent">C</span></a>
+    <div class="site-nav__links">
+      <a href="#reel">Reel</a>
+      <a href="#work">Work</a>
+      <a href="#essays">Essays</a>
+      <a href="#contact">Contact</a>
+    </div>
+  </div>
+</nav>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div id="hero-media" class="hero__media hero__media--empty">
+      <span>sizzle reel loading — see assets/js/config.js to add yours</span>
+    </div>
+    <div class="hero__scrim"></div>
+
+    <button id="hero-sound" class="hero__sound" type="button" hidden>🔇 sound off</button>
+    <span class="hero__scroll">scroll</span>
+
+    <div class="hero__content">
+      <h1 class="hero__name">Madeline <span class="accent">Carpinelli</span></h1>
+      <p class="hero__role">Director<span class="sep">·</span>Producer<span class="sep">·</span>Writer</p>
+      <div class="hero__cta">
+        <a class="btn btn--primary" href="#reel">Watch reel</a>
+        <a class="btn" href="#work">See work</a>
+        <a class="btn" href="#contact">Get in touch</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-strip">
+    <div class="wrap">
+      <!-- TODO: replace with your real bio. Two or three sentences. -->
+      <p>
+        <strong>Madeline Carpinelli</strong> makes character-driven stories for narrative,
+        documentary, and branded work — from first draft through the final cut. Recent
+        projects have screened at regional festivals and shipped for independent and
+        commercial clients. Based in Los Angeles, available for freelance directing,
+        producing, and writing work.
+      </p>
+    </div>
+  </section>
+
+  <section id="reel">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 class="section__title">Reels</h2>
+        <p class="section__note">Full-length screeners available on request.</p>
+      </div>
+
+      <div class="reel-grid">
+        <article class="reel-card">
+          <div id="reel-director-media" class="reel-card__media reel-card__media--empty">
+            <span class="glyph">▶</span>
+            <span>Director's reel not linked yet — add a URL in config.js.</span>
+          </div>
+          <div class="reel-card__meta">
+            <span class="reel-card__title">Director's Reel</span>
+            <span class="reel-card__runtime">2:45</span>
+          </div>
+          <p class="reel-card__logline">A survey of narrative and commercial directing work.</p>
+        </article>
+
+        <article class="reel-card">
+          <div id="reel-editing-media" class="reel-card__media reel-card__media--empty">
+            <span class="glyph">▶</span>
+            <span>Editing reel not linked yet — add a URL in config.js.</span>
+          </div>
+          <div class="reel-card__meta">
+            <span class="reel-card__title">Editing Reel</span>
+            <span class="reel-card__runtime">3:10</span>
+          </div>
+          <p class="reel-card__logline">Cut-driven highlights across narrative, doc, and branded projects.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 class="section__title">Selected Work</h2>
+        <p class="section__note">Full CV and screeners available on request.</p>
+      </div>
+
+      <div id="work-filter" class="filter-bar" role="group" aria-label="Filter work by role">
+        <button type="button" data-role="all" aria-pressed="true">All</button>
+        <button type="button" data-role="director" aria-pressed="false">Director</button>
+        <button type="button" data-role="producer" aria-pressed="false">Producer</button>
+        <button type="button" data-role="writer" aria-pressed="false">Writer</button>
+        <button type="button" data-role="editor" aria-pressed="false">Editor</button>
+      </div>
+
+      <!-- TODO: replace each card below with your real credits.
+           data-roles accepts one or more of: director producer writer editor -->
+      <div class="work-grid">
+        <div class="work-card" data-roles="director writer">
+          <div class="work-card__tile work-card__tile--1"><span class="work-card__tile-title">Static Bloom</span></div>
+          <div class="work-card__body">
+            <span class="work-card__role">Director, Writer</span>
+            <span class="work-card__year">2025</span>
+          </div>
+        </div>
+
+        <div class="work-card" data-roles="producer">
+          <div class="work-card__tile work-card__tile--2"><span class="work-card__tile-title">The Long Commute</span></div>
+          <div class="work-card__body">
+            <span class="work-card__role">Producer</span>
+            <span class="work-card__year">2023</span>
+          </div>
+        </div>
+
+        <div class="work-card" data-roles="director editor">
+          <div class="work-card__tile work-card__tile--3"><span class="work-card__tile-title">Glass Hour</span></div>
+          <div class="work-card__body">
+            <span class="work-card__role">Director, Editor</span>
+            <span class="work-card__year">2024</span>
+          </div>
+        </div>
+
+        <div class="work-card" data-roles="director writer editor">
+          <div class="work-card__tile work-card__tile--4"><span class="work-card__tile-title">Night Shift at the Arcade</span></div>
+          <div class="work-card__body">
+            <span class="work-card__role">Director, Writer, Editor</span>
+            <span class="work-card__year">2022</span>
+          </div>
+        </div>
+
+        <div class="work-card" data-roles="editor">
+          <div class="work-card__tile work-card__tile--5"><span class="work-card__tile-title">Paper Routes</span></div>
+          <div class="work-card__body">
+            <span class="work-card__role">Editor</span>
+            <span class="work-card__year">2021</span>
+          </div>
+        </div>
+
+        <div class="work-card" data-roles="producer editor">
+          <div class="work-card__tile work-card__tile--6"><span class="work-card__tile-title">Field Notes</span></div>
+          <div class="work-card__body">
+            <span class="work-card__role">Producer, Editor</span>
+            <span class="work-card__year">2023</span>
+          </div>
+        </div>
+
+        <div class="work-card" data-roles="director">
+          <div class="work-card__tile work-card__tile--1"><span class="work-card__tile-title">Runwell — "First Mile"</span></div>
+          <div class="work-card__body">
+            <span class="work-card__role">Director</span>
+            <span class="work-card__year">2025</span>
+          </div>
+        </div>
+
+        <div class="work-card" data-roles="editor">
+          <div class="work-card__tile work-card__tile--2"><span class="work-card__tile-title">Orchard Co. — Brand Film</span></div>
+          <div class="work-card__body">
+            <span class="work-card__role">Editor</span>
+            <span class="work-card__year">2022</span>
+          </div>
+        </div>
+      </div>
+
+      <p class="work-note">Full resume and screeners available on request — see <a href="#contact">contact</a>.</p>
+    </div>
+  </section>
+
+  <section id="essays">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 class="section__title">Essays</h2>
+        <p class="section__note">Occasional writing on craft, process, and the work itself.</p>
+      </div>
+
+      <div class="essay-list">
+        <a class="essay-row" href="essays/directing-in-the-edit.html">
+          <div class="essay-row__left">
+            <div class="essay-row__title">Directing in the Edit</div>
+            <p class="essay-row__excerpt">Most of what people call "directing" actually happens after the set is struck.</p>
+          </div>
+          <span class="essay-row__year">2025</span>
+        </a>
+        <a class="essay-row" href="essays/the-cut-is-the-argument.html">
+          <div class="essay-row__left">
+            <div class="essay-row__title">The Cut Is the Argument</div>
+            <p class="essay-row__excerpt">Every edit decision is a small claim about what the scene is actually about.</p>
+          </div>
+          <span class="essay-row__year">2024</span>
+        </a>
+        <a class="essay-row" href="essays/on-working-fast.html">
+          <div class="essay-row__left">
+            <div class="essay-row__title">On Working Fast</div>
+            <p class="essay-row__excerpt">Low-budget filmmaking forces a kind of discipline that's easy to lose once there's more money in the room.</p>
+          </div>
+          <span class="essay-row__year">2023</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <div class="section__head">
+        <h2 class="section__title">Contact</h2>
+        <p class="section__note">Available for freelance directing, producing, writing, and editing work.</p>
+      </div>
+
+      <div class="contact-grid">
+        <a id="contact-email" class="contact-email" href="mailto:hello@example.com">hello@example.com</a>
+        <ul id="contact-links" class="contact-links">
+          <noscript>
+            <li><a href="https://www.imdb.com/name/nmXXXXXXX/">IMDb</a></li>
+          </noscript>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap" style="display:flex; justify-content:space-between; flex-wrap:wrap; gap:0.5rem; width:100%;">
+    <span>© <span id="year">2026</span> Madeline Carpinelli. Built with HTML, CSS, and JS — no framework.</span>
+    <span><a href="https://github.com/mcarpinelli/mads-website" target="_blank" rel="noopener">view source</a></span>
+  </div>
+</footer>
+
+<script src="assets/js/config.js"></script>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
